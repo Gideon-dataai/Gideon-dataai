@@ -6,7 +6,7 @@ Welcome to my GitHub profile!
 
 I am a **Healthcare Data Analyst**, combining my healthcare background with practical technical skills to investigate problems, identify patterns, and support data-driven decisions.
 
-My primary focus is **Healthcare Analytics**, complemented by projects in **Business Intelligence and Operations Analytics**.
+My focus is **Healthcare Analytics**, spanning clinical operations, health informatics, quality measurement, healthcare finance and population health.
 
 ---
 
@@ -60,16 +60,10 @@ My healthcare analytics projects explore:
 
 ---
 
-## 📈 Business & Operations Analytics
+## 🌍 Population Health Analytics
 
-Alongside healthcare analytics, I am developing projects involving:
-
-- Customer Churn and Retention
-- Customer Lifetime Value (LTV)
-- Business Performance Analysis
-- Inventory Management
-- Supply Chain Analytics
-- Operational Efficiency
+- Population Health & Chronic Disease Analytics (planned)
+- Disease prevalence and health disparities
 
 ---
 
@@ -141,7 +135,7 @@ I am interested in opportunities involving:
 - Clinical Operations Analytics
 - Business Intelligence
 - Data Analysis
-- Operational Analytics
+- Population Health Analytics
 
 🌐 **Portfolio:** [Visit My Website](https://gideon-dataai.github.io/gideon-odeyemi-portfolio/)
 
