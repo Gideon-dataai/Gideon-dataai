@@ -1,10 +1,10 @@
 # Gideon Odeyemi
 
-### Clinical & Operations Data Analytics | Healthcare Background
+### Healthcare Data Analyst | Healthcare Background
 
 Welcome to my GitHub profile!
 
-I am building my career in **Clinical & Operations Data Analytics**, combining my healthcare background with practical technical skills to investigate problems, identify patterns, and support data-driven decisions.
+I am a **Healthcare Data Analyst**, combining my healthcare background with practical technical skills to investigate problems, identify patterns, and support data-driven decisions.
 
 My primary focus is **Healthcare Analytics**, complemented by projects in **Business Intelligence and Operations Analytics**.
 
@@ -13,7 +13,7 @@ My primary focus is **Healthcare Analytics**, complemented by projects in **Busi
 ## 👨‍💻 About Me
 
 - 🏥 **Background:** Healthcare
-- 📊 **Career Focus:** Clinical & Operations Data Analytics
+- 📊 **Career Focus:** Healthcare Data Analytics
 - 💻 **Technical Interests:** Healthcare Analytics, Business Intelligence, Data Engineering, and Operational Analytics
 - 🎯 **Goal:** Transform complex data into clear, meaningful, and actionable insights
 - 📍 **Location:** Nigeria
